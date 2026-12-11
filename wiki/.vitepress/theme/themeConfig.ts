@@ -71,7 +71,8 @@ export const themeConfig: DefaultTheme.Config = {
           { text: 'Багзилла ALT Linux', link: 'https://bugzilla.altlinux.org/' }, 
           { text: 'Бета-версии ALT Linux', link: 'https://beta.altlinux.org/' }, 
           { text: 'Ночные сборки ALT Linux', link: 'https://nightly.altlinux.org/' }, 
-          { text: 'Реестр контейнеров OCI ALT Linux', link: 'https://registry.basealt.ru/' }, 
+          { text: 'Реестр контейнеров OCI ALT Linux', link: 'https://registry.basealt.ru/' },
+          { text: 'Обновления ALT Linux', link: 'https://updates.altlinux.org/' }, 
         ]
       },
     ],
